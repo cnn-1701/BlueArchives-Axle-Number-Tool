@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\surface\\OneDrive\\\u78A7\u84DD\u6863\u6848\\\u6392\u8F74\u5DE5\u5177\\Project1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DF69A0D2-928D-4E5E-AE6E-DFDF17529BEB}|Project1.vcxproj|C:\\Users\\surface\\OneDrive\\\u78A7\u84DD\u6863\u6848\\\u6392\u8F74\u5DE5\u5177\\Project1\\test.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{DF69A0D2-928D-4E5E-AE6E-DFDF17529BEB}|Project1.vcxproj|solutionrelative:test.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF69A0D2-928D-4E5E-AE6E-DFDF17529BEB}|Project1.vcxproj|C:\\Users\\surface\\OneDrive\\\u78A7\u84DD\u6863\u6848\\\u6392\u8F74\u5DE5\u5177\\Project1\\game.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{DF69A0D2-928D-4E5E-AE6E-DFDF17529BEB}|Project1.vcxproj|solutionrelative:game.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "game.c",
+              "DocumentMoniker": "C:\\Users\\surface\\OneDrive\\\u78A7\u84DD\u6863\u6848\\\u6392\u8F74\u5DE5\u5177\\Project1\\game.c",
+              "RelativeDocumentMoniker": "game.c",
+              "ToolTip": "C:\\Users\\surface\\OneDrive\\\u78A7\u84DD\u6863\u6848\\\u6392\u8F74\u5DE5\u5177\\Project1\\game.c",
+              "RelativeToolTip": "game.c",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2026-01-14T12:22:31.678Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "test.c",
+              "DocumentMoniker": "C:\\Users\\surface\\OneDrive\\\u78A7\u84DD\u6863\u6848\\\u6392\u8F74\u5DE5\u5177\\Project1\\test.c",
+              "RelativeDocumentMoniker": "test.c",
+              "ToolTip": "C:\\Users\\surface\\OneDrive\\\u78A7\u84DD\u6863\u6848\\\u6392\u8F74\u5DE5\u5177\\Project1\\test.c",
+              "RelativeToolTip": "test.c",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAAkAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2026-01-14T11:55:00.846Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
